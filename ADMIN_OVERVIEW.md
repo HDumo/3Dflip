@@ -18,8 +18,7 @@ To demonstrate a simple 3D game: a scene you can walk around, physics, sound, me
 |---|---|
 | `src/cmsc325/project1/` | The two Java source files (the game and its menus) |
 | `assets/` | 3D models, textures, sounds and the menu layout |
-| `.github/workflows/` | Two Azure deployment workflows |
 
 ## Things an admin should know
 - There is no build file (no Maven or Gradle project) in the repository, so it has to be set up in an IDE with jMonkeyEngine to run.
-- **Both workflows run on every push to `master` and try to deploy to Azure Web Apps** (`hayderh` and `myhdapp`). One expects a Node.js project and the other a Maven project, and neither exists here, so they are not expected to succeed. This is a desktop game, not a website. Consider removing the workflows and their Azure publish secrets if they are no longer wanted.
+- The two Azure deployment workflows were removed in December 2026 because they could not succeed: this is a desktop game, and the projects they expected are not here. The Azure web apps (`hayderh`, `myhdapp`) and their publish secrets in the repository settings were not touched; delete them if they are no longer wanted.
